@@ -10,3 +10,6 @@ Capturile paaginilor a prototipului creat în Figma:
 
 4. Componente create pentru realizarea prototipului.
 <img width="519" height="550" alt="image" src="https://github.com/user-attachments/assets/c4efbf1d-e790-4b34-bc64-ec62bcf0ed57" />
+
+5. Paleta de culori utilizată:
+<img width="571" height="560" alt="image" src="https://github.com/user-attachments/assets/12b9da1b-fd20-4b69-a146-fb9de4e13267" />

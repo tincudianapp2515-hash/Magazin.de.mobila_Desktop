@@ -7,3 +7,6 @@ Capturile paaginilor a prototipului creat în Figma:
 
 3. Pagina de căutare, coșul cu comenzi și contul utilizatorului.
 <img width="875" height="532" alt="image" src="https://github.com/user-attachments/assets/01efa1ce-8288-43bd-b724-e253f292719f" />
+
+4. Componente create pentru realizarea prototipului.
+<img width="519" height="550" alt="image" src="https://github.com/user-attachments/assets/c4efbf1d-e790-4b34-bc64-ec62bcf0ed57" />

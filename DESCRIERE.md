@@ -1,0 +1,2 @@
+Proiectul reprezintă un prototip de magazin online de mobilă, conceput pentru a simula experiența de navigare și explorare a produselor într-o platformă de comerț electronic. Interfața permite utilizatorilor să vizualizeze mobilierul disponibil, să acceseze pagini individuale ale produselor, să exploreze coșul de cumpărături și să acceseze secțiunea contului personal.
+Prototipul urmărește să prezinte structura, aspectul vizual și navigarea unui magazin online, fără a implementa toate funcționalitățile unui sistem real de comerț electronic.

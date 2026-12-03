@@ -9,4 +9,4 @@ SCREENSHOTS - conține capturi de ecran ale interfeței aplicației, precum pagi
 DESIGN - conține schițele interfeței, paleta de culori și elemente grafice utilizate.
 PROTOTYPE - conține prototipul din figma.
 
-Prototipul Figma: https://www.figma.com/design/DFxeKBBkk4Gm5z2sX3paN4/Prototip?node-id=0-1&p=f&t=Oo8CsEkBcMt2OGCZ-0
+Prototipul Figma: https://www.figma.com/design/DFxeKBBkk4Gm5z2sX3paN4/Prototip?node-id=0-1&t=BYOtWRc7bgWb8ogL-1
